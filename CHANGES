@@ -8,6 +8,11 @@ the VDT, then please refer to this link:
    http://vdt.cs.wisc.edu/releases/certs/ca_changes.txt
 OSG CA Package in new format (md5, sha1 hashes) to support openssl 1.x
 
+Changes from 1.148 to 1.149
+---------------------------
+(7 December 2026)
+
+* Added RPDNC namespaces aligned with GEANT TCS and TENET CPS v2.3 (EU,ZA)
 
 Changes from 1.147 to 1.148
 ---------------------------

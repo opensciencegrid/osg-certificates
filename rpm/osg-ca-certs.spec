@@ -1,5 +1,5 @@
-%define igtf_version 1.148
-%define osg_version  1.148
+%define igtf_version 1.149
+%define osg_version  1.149
 %define release_num  1
 %define vtag         %{osg_version}.igtf.%{igtf_version}-%{release_num}
 %define enable_trusted_sha1_certs 0
@@ -99,6 +99,9 @@ mv certificates/* $RPM_BUILD_ROOT/etc/grid-security/certificates/
 %endif
 
 %changelog
+* Mon Dec 7 2026 Matt Westphall <westphall@wisc.edu> - 1.149-1
+- Update to IGTF 1.149 (SOFTWARE-6466)
+
 * Fri Nov 13 2026 Matt Westphall <westphall@wisc.edu> - 1.148-1
 - Update to IGTF 1.148 (SOFTWARE-6456)
 
